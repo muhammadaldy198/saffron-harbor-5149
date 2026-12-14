@@ -8,17 +8,19 @@ import os
 def main():
     recipe = """GLYCERIN-BRIDGED COCO MADEMOISELLE
 
-10ml roller. Glycerin suspends lychee between oil/alcohol phases so it blooms with florals instead of vanishing with citrus.
+15ml spray. Glycerin suspends lychee so it blooms with florals instead of vanishing with citrus—extending this elusive note into the heart.
 
-BASE (rest 10min): 8 drops patchouli + 6 vetiver + 5 vanilla absolute + 3 white musk + 2ml jojoba. Roll to blend.
+BASE: 3 drops patchouli + 3 vetiver + 4 vanilla absolute + 6 white musk oil.
 
-LYCHEE BRIDGE: Mix 4 drops lychee oil into 8 drops vegetable glycerin until milky, add to roller. Glycerin delays evaporation, holding lychee active through minutes 5-30.
+LYCHEE BRIDGE: Stir 3 drops lychee oil into 6 drops vegetable glycerin until milky, add to bottle. Glycerin delays lychee evaporation 10-20min.
 
-HEART: Add 7 drops May rose absolute + 6 jasmine sambac. Roll.
+HEART: Add 8 drops May rose absolute + 7 jasmine sambac.
 
-TOP: Add 5 drops FCF bergamot + 4 sweet orange. Top with ~7ml perfumer's alcohol (or 190-proof).
+TOP: Add 6 drops FCF bergamot + 5 Sicilian orange oil. Top to 15ml with perfumer's alcohol (or 95% ethanol).
 
-WEAR: 1min=bright citrus, 10min=lychee-rose-jasmine heart, 60min=soft wood-vanilla base. Patch test 24hr first. FCF bergamot avoids photosensitivity. Keeps 5 months sealed."""
+REST: Shake well, rest 3 days sealed, shaking daily. Spray atomizes into fine mist.
+
+WEAR: 1min=citrus, 15min=lychee-rose-jasmine, 90min=musk-vanilla-wood. Patch test 24hr first. FCF bergamot avoids photosensitivity."""
 
     os.makedirs('/output', exist_ok=True)
     with open('/output/entry.txt', 'w', encoding='utf-8') as f:

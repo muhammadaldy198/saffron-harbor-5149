@@ -1,8 +1,8 @@
 # Glycerin-Bridged Coco Mademoiselle Perfume Recipe
 
-[![make.fun entry](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/muhammadaldy198/saffron-harbor-5149)](https://make.fun/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/muhammadaldy198/saffron-harbor-5149)
-[![rank](https://make.fun/rank/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/muhammadaldy198/saffron-harbor-5149)](https://make.fun/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/muhammadaldy198/saffron-harbor-5149)
-[![reward](https://make.fun/reward/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/muhammadaldy198/saffron-harbor-5149)](https://make.fun/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/muhammadaldy198/saffron-harbor-5149)
+[![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/muhammadaldy198/saffron-harbor-5149/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/muhammadaldy198/saffron-harbor-5149/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 A beginner-friendly DIY perfume recipe inspired by Coco Mademoiselle, featuring an innovative glycerin-bridge technique to keep lychee present throughout the fragrance's development—from citrus top notes through floral heart to woody-vanilla base.
 
@@ -20,7 +20,7 @@ Run the main script to generate the recipe:
 python3 main.py
 ```
 
-This writes the complete recipe (795 characters) to `/output/entry.txt` in UTF-8 encoding.
+This writes the complete recipe (784 characters) to `/output/entry.txt` in UTF-8 encoding.
 
 ## Testing
 
